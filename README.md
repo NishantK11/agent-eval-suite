@@ -2,7 +2,7 @@
 
 > Automated tests for my own chatbots and voice agents — accuracy, hallucination, safety, cost and latency — run before every change.
 
-**Status:** 🚧 Building in public (started Dec 2026). This README is the design. Code is added as each roadmap item works.
+**Status:**  This README is the design. Code is added as each roadmap item works.
 
 ---
 
